@@ -2,7 +2,7 @@
 
 Ontwerp en maak een interactieve website voor een opdrachtgever.
 
-De instructie vind je in: [INSTRUCTIONS.md](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/INSTRUCTIONS.md)
+De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki)
 
 # Titel
 <!-- Geef je project een titel en schrijf in één zin wat het is -->
