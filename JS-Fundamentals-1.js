@@ -1,3 +1,8 @@
+/*
+JS FUNDAMENTALS 
+JS Fundamentals over variabelen, operations en functions.
+*/
+
 //Week 1
 //Programming User Interaction
 
