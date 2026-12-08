@@ -18,19 +18,33 @@ button.addEventListener("click", (event) => {
     // console.log(event.target);    // element clicked
     // console.log(event.timeStamp); // when element was created
 
-    console.log("screenX " + event.screenX) //horizontale positie van de pointer
+    // console.log("screenX " + event.screenX) //horizontale positie van de pointer
+    console.log(event)
 
 });
 
+let html = document.querySelector("html")
+html.addEventListener("mousemove", (event) => {
+  // console.log("pointer position: x:" + event.screenX + " y:" + event.screenY)
+})
 
+
+let woord = ""
 document.addEventListener("keydown", logKey);
 
-    function logKey(event) {
-        // console.log(event)
-        // console.log(event.code);
-        console.log(event.key);
-        
-    }
+
+  function logKey(event) {
+      // console.log(event)
+      // console.log(event.code);
+      // console.log(event.key);
+      if(event.code=="Enter"){
+        console.log(woord)
+        woord=""
+      }
+      woord += event.key;
+      
+      
+  }
 
 
 </script>
